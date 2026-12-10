@@ -129,7 +129,8 @@ desenha.
   devolver).
 - **Tipografia:** Schibsted Grotesk nos títulos, pesada (900) e em maiúsculas no Impacto, com as letras juntas;
   Geist no texto; Geist Mono nos números (preços, contagens, notas, passos e rótulos). Elétrico usa Schibsted
-  800 sem maiúsculas; Papel, Geist 800.
+  800 sem maiúsculas; Papel, Geist 800. Todo texto na fonte dos títulos que pode quebrar linha usa a entrelinha
+  `--lh-display` (1,22): menos que isso, a cedilha de uma linha encosta no til ou no circunflexo da de baixo.
 - **Cores:** contraste forte e uma cor de impacto. Impacto: preto-carvão, branco-gelo e amarelo-limão neon.
   Elétrico: branco azulado, azul-cobalto e laranja. Papel: off-white, preto e vermelho. O destaque
   (`--c-accent`) pinta faixas, blocos e checks; os adesivos (`--c-sticker`) pintam selos de desconto e de

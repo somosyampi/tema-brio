@@ -1,6 +1,6 @@
 {
   "name": "Faixa em movimento",
-  "icon": "slider",
+  "icon": "text-box",
   "pages": [
     "home",
     "product",

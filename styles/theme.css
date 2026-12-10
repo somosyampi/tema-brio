@@ -5998,6 +5998,10 @@ button.gallery-main:enabled {
     scroll-snap-align: center;
   }
 
+  .gallery-grid {
+    margin-bottom: 20px;
+  }
+
   .gallery-grid li:first-child {
     aspect-ratio: 4 / 5;
   }
@@ -6022,8 +6026,7 @@ button.gallery-main:enabled {
     grid-column: 1;
   }
 
-  .product-page[data-gallery='grid'] > yampi-island,
-  .product-page[data-gallery='grid'] > .product {
+  .product-page[data-gallery='grid'] .product {
     grid-column: 2;
   }
 

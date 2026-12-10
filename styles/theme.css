@@ -2011,6 +2011,8 @@ body:has(main .cta-final) .footer-cta {
 }
 
 .products[data-layout='rail'] {
+  --rail-top: 36%;
+
   grid-template-columns: none;
   grid-auto-columns: calc((100% - (var(--cols-m, 2) - 0.6) * 12px) / (var(--cols-m, 2) + 0.4));
   padding-bottom: 6px;
@@ -2020,10 +2022,6 @@ body:has(main .cta-final) .footer-cta {
   .products[data-layout='rail'] {
     grid-auto-columns: calc((100% - (var(--cols, 4) - 1) * 18px) / var(--cols, 4));
   }
-}
-
-.products[data-layout='rail'] {
-  --rail-top: 36%;
 }
 
 .card {
@@ -2492,10 +2490,6 @@ body:has(main .cta-final) .footer-cta {
   line-height: 0.9;
 }
 
-.hero-product[data-layout='stage'] .hp-title {
-  font-size: var(--d1);
-}
-
 @media (max-width: 899.98px) {
   .hero-product:not([data-layout='stage']) .hp-grid {
     display: flex;
@@ -2622,6 +2616,7 @@ body:has(main .cta-final) .footer-cta {
 
 .hero-product[data-layout='stage'] .hp-title {
   max-width: 14ch;
+  font-size: var(--d1);
 }
 
 .hero-product[data-layout='stage'] .hp-media {
@@ -3043,11 +3038,6 @@ body:has(main .cta-final) .footer-cta {
   }
 }
 
-.marquee-block {
-  position: relative;
-  overflow: hidden;
-}
-
 .marquee-block[data-pad='none'] {
   padding-block: 0;
 }
@@ -3060,6 +3050,9 @@ body:has(main .cta-final) .footer-cta {
 
 .marquee-block {
   --mq-size: clamp(22px, 2.6vw, 38px);
+
+  position: relative;
+  overflow: hidden;
 }
 
 .marquee-block[data-size='s'] {
@@ -3110,6 +3103,7 @@ body:has(main .cta-final) .footer-cta {
 .marquee-block[data-style='tilt'] {
   padding-block: clamp(32px, 5vw, 72px);
   background: var(--c-bg);
+  isolation: isolate;
 }
 
 .marquee-block[data-style='tilt'] .marquee {
@@ -3118,10 +3112,6 @@ body:has(main .cta-final) .footer-cta {
   margin-left: -5%;
   background: var(--bg);
   rotate: -3deg;
-}
-
-.marquee-block[data-style='tilt'] {
-  --bg-band: var(--bg);
 }
 
 .marquee-block[data-style='tilt'] .marquee-cross {
@@ -3134,10 +3124,6 @@ body:has(main .cta-final) .footer-cta {
   font: var(--heading-weight, 900) var(--mq-size) / 1 var(--heading);
   text-transform: var(--heading-case, uppercase);
   rotate: 3deg;
-}
-
-.marquee-block[data-style='tilt'] {
-  isolation: isolate;
 }
 
 .bento-grid {
@@ -5702,7 +5688,6 @@ button.gallery-main:enabled {
   width: 100%;
 }
 
-.product-info > .video,
 .product-info .video {
   margin-top: 8px;
 }

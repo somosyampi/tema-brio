@@ -336,7 +336,7 @@
     ],
     "default": "\"Geist Mono\",\"Geist Mono Fallback\"",
     "css": "--font-num",
-    "help": "Preços, contagens, notas e os números dos passos."
+    "help": "Tarjas, contagens, cronômetro e os números dos passos. Preços e notas ficam na Geist, com algarismos de mesma largura."
   },
   {
     "id": "heading_scale",

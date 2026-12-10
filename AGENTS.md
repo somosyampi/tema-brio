@@ -128,7 +128,9 @@ desenha.
   padrões falam do que vale para toda loja da Yampi (pagamento seguro, entrega com rastreio, 7 dias para
   devolver).
 - **Tipografia:** Schibsted Grotesk nos títulos, pesada (900) e em maiúsculas no Impacto, com as letras juntas;
-  Geist no texto; Geist Mono nos números (preços, contagens, notas, passos e rótulos). Elétrico usa Schibsted
+  Geist no texto; Geist Mono nas tarjas, contagens, passos e rótulos. Preços e notas ficam na Geist com
+  `tabular-nums` (`--price`), seja qual for a fonte do texto: na mono e nos algarismos de mesma largura da
+  Schibsted, a vírgula ocupa uma casa inteira ("R$ 438 , 69"). Elétrico usa Schibsted
   800 sem maiúsculas; Papel, Geist 800. Todo texto na fonte dos títulos que pode quebrar linha usa a entrelinha
   `--lh-display` (1,22): menos que isso, a cedilha de uma linha encosta no til ou no circunflexo da de baixo.
 - **Cores:** contraste forte e uma cor de impacto. Impacto: preto-carvão, branco-gelo e amarelo-limão neon.

@@ -1,0 +1,161 @@
+{
+  "name": "Selo de garantia",
+  "icon": "badge-check",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "number",
+      "type": "text",
+      "label": "Número do selo",
+      "group": "Selo",
+      "default": "7",
+      "help": "Os dias da garantia, por exemplo."
+    },
+    {
+      "id": "unit",
+      "type": "text",
+      "label": "Embaixo do número",
+      "group": "Selo",
+      "default": "dias"
+    },
+    {
+      "id": "seal_text",
+      "type": "text",
+      "label": "Texto em volta do selo",
+      "group": "Selo",
+      "default": "Garantia de satisfação ✦ Compra sem risco ✦"
+    },
+    {
+      "id": "spin",
+      "type": "boolean",
+      "label": "Selo girando",
+      "group": "Selo",
+      "default": true
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Compra sem risco"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Gostou ou devolvemos seu dinheiro"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Você tem 7 dias depois de receber para devolver o produto, sem precisar explicar o motivo."
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Pontos",
+      "group": "Conteúdo",
+      "default": "Devolução sem burocracia\nReembolso pelo mesmo meio de pagamento",
+      "help": "Um por linha, com um check na frente."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": ""
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Selo ao lado"
+        },
+        {
+          "value": "banner",
+          "label": "Faixa"
+        },
+        {
+          "value": "center",
+          "label": "Centralizado"
+        }
+      ],
+      "default": "split",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

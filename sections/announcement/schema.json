@@ -1,0 +1,110 @@
+{
+  "name": "Barra de avisos",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "messages",
+      "type": "list",
+      "label": "Avisos",
+      "max": 8,
+      "help": "Vazia, a barra mostra o desconto no Pix e as parcelas sem juros da loja.",
+      "fields": [
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "marquee",
+          "label": "Em movimento"
+        },
+        {
+          "value": "static",
+          "label": "Parada"
+        }
+      ],
+      "default": "marquee",
+      "display": "buttons"
+    },
+    {
+      "id": "speed",
+      "type": "number",
+      "label": "Duração de uma volta (s)",
+      "group": "Layout",
+      "min": 10,
+      "max": 90,
+      "step": 5,
+      "default": 35,
+      "visible_if": {
+        "style": "marquee"
+      }
+    },
+    {
+      "id": "separator",
+      "type": "select",
+      "label": "Separador",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "✦",
+          "label": "✦ Estrela"
+        },
+        {
+          "value": "●",
+          "label": "● Bolinha"
+        },
+        {
+          "value": "★",
+          "label": "★ Estrela cheia"
+        },
+        {
+          "value": "/",
+          "label": "/ Barra"
+        },
+        {
+          "value": "none",
+          "label": "Sem separador"
+        }
+      ],
+      "default": "✦"
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Fundo próprio",
+      "group": "Estilo",
+      "help": "Vazio, vale o das cores da seção."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Texto próprio",
+      "group": "Estilo"
+    }
+  ]
+}

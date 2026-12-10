@@ -1,0 +1,187 @@
+{
+  "name": "Headline de oferta",
+  "icon": "text-cta",
+  "pages": [
+    "home",
+    "product",
+    "landing"
+  ],
+  "manual": "Com a contagem regressiva ligada, o prazo é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "product",
+      "type": "product",
+      "label": "Produto",
+      "group": "Produto",
+      "help": "Na página do produto e na landing page, vale o produto da página."
+    },
+    {
+      "id": "sticker",
+      "type": "text",
+      "label": "Adesivo",
+      "group": "Conteúdo",
+      "default": "Oferta especial"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "",
+      "help": "Vazio, vale o nome do produto."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Pagamento seguro, entrega para todo o Brasil e 7 dias para devolver."
+    },
+    {
+      "id": "show_price",
+      "type": "boolean",
+      "label": "Preço com o desconto",
+      "group": "Preço",
+      "default": true,
+      "help": "O de/por, o desconto, o Pix e as parcelas vêm do produto."
+    },
+    {
+      "id": "show_rating",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "group": "Preço",
+      "default": true
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Quero o meu"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "help": "Vazio, leva à compra (na página inicial, ao produto)."
+    },
+    {
+      "id": "countdown",
+      "type": "select",
+      "label": "Contagem regressiva",
+      "group": "Contagem",
+      "options": [
+        {
+          "value": "off",
+          "label": "Desligada"
+        },
+        {
+          "value": "daily",
+          "label": "Todo dia às 23:59"
+        },
+        {
+          "value": "date",
+          "label": "Numa data"
+        }
+      ],
+      "default": "off"
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Data e hora do fim",
+      "group": "Contagem",
+      "visible_if": {
+        "countdown": "date"
+      }
+    },
+    {
+      "id": "countdown_title",
+      "type": "text",
+      "label": "Título da contagem",
+      "group": "Contagem",
+      "default": "A oferta termina em",
+      "visible_if": {
+        "countdown": [
+          "daily",
+          "date"
+        ]
+      }
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "center",
+          "label": "Centralizado"
+        },
+        {
+          "value": "left",
+          "label": "Preço ao lado"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

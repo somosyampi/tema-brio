@@ -1,0 +1,57 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main",
+      "settings": {
+        "show_specifications": false
+      }
+    },
+    {
+      "id": "faixa",
+      "type": "marquee",
+      "settings": {
+        "scheme": "contrast",
+        "size": "s"
+      }
+    },
+    {
+      "id": "combos",
+      "type": "product-combos"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "beneficios",
+      "type": "bento",
+      "settings": {
+        "title": "Por que vale cada centavo"
+      }
+    },
+    {
+      "id": "especificacoes",
+      "type": "product-specs"
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq",
+      "settings": {
+        "layout": "stacked"
+      }
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

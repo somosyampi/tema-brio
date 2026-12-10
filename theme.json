@@ -1,0 +1,98 @@
+{
+  "name": "Brio",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Tema de alta conversão para marcas de produto herói: contraste forte, títulos gigantes, faixas em movimento e uma página inicial que funciona como landing page. Página de produto com escolha de quantidade em cartões, garantias perto do botão e barra de compra fixa.",
+    "highlights": [
+      "Para gadgets, suplementos, beleza, casa e fitness",
+      "Produto herói no topo, com nota, preço, Pix e botão de compra",
+      "Nós x eles, antes e depois, grade de benefícios e selo de garantia",
+      "Escolha de quantidade em cartões com as faixas de desconto do produto",
+      "Barra de compra fixa e garantias e pagamentos perto do botão",
+      "Landing pages com headline de oferta, números e chamada final",
+      "Três estilos prontos: Impacto, Elétrico e Papel",
+      "Faixas em movimento só com CSS, que param para quem pede menos movimento"
+    ],
+    "segments": [
+      "eletronicos",
+      "bem-estar",
+      "beleza",
+      "casa-e-decoracao",
+      "esporte"
+    ],
+    "features": [
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos",
+      "comparativo",
+      "antes-e-depois",
+      "contagem-regressiva",
+      "ranking",
+      "rotina-em-passos",
+      "especificacoes-tecnicas"
+    ],
+    "changes": [
+      "Primeira versão do Brio, para marcas de produto herói, com landing pages, comparativo, antes e depois e escolha de quantidade em cartões."
+    ],
+    "demo": "https://tema-brio.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner de título gigante, o adesivo de frete e a faixa de benefícios em movimento"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com o cabeçalho em pílula e o banner com o botão de compra"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com o adesivo de desconto, benefícios com check e o Pix em destaque"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com a foto quadrada, o adesivo de desconto e o título em maiúsculas"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com o total de produtos em adesivo e cards de borda grossa"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, com os atalhos de subcategoria e o botão de compra rápida no card"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a headline de oferta, o preço de/por, o Pix e o bloco de compra"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular, com a headline de oferta, a economia em reais e o botão de compra"
+      }
+    ]
+  }
+}

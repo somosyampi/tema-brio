@@ -1,0 +1,505 @@
+{
+  "name": "Produto",
+  "icon": "shirt",
+  "pages": [
+    "product"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "image_fit",
+      "type": "select",
+      "label": "Ajuste da foto",
+      "group": "Fotos",
+      "options": [
+        {
+          "value": "contain",
+          "label": "Inteira"
+        },
+        {
+          "value": "cover",
+          "label": "Preenchendo"
+        }
+      ],
+      "default": "contain",
+      "display": "buttons"
+    },
+    {
+      "id": "sticker",
+      "type": "text",
+      "label": "Adesivo na foto",
+      "group": "Fotos",
+      "default": "",
+      "help": "Vazio, mostra o desconto do produto, quando ele tiver."
+    },
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_brand",
+      "type": "boolean",
+      "label": "Marca",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_ratings",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_warranty",
+      "type": "boolean",
+      "label": "Garantia",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "benefits",
+      "type": "textarea",
+      "label": "Benefícios com check",
+      "group": "Benefícios",
+      "default": "Entrega para todo o Brasil\nPagamento seguro\n7 dias para devolver",
+      "help": "Um por linha, perto do título. Quando a descrição do produto tem uma lista, os itens dela entram no lugar."
+    },
+    {
+      "id": "benefits_from_description",
+      "type": "boolean",
+      "label": "Usar a lista da descrição",
+      "group": "Benefícios",
+      "default": true
+    },
+    {
+      "id": "add_label",
+      "type": "text",
+      "label": "Texto do botão de compra",
+      "group": "Compra",
+      "default": "Adicionar ao carrinho"
+    },
+    {
+      "id": "low_stock",
+      "type": "number",
+      "label": "Aviso de estoque baixo",
+      "group": "Compra",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 5,
+      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga o aviso."
+    },
+    {
+      "id": "trust",
+      "type": "list",
+      "label": "Garantias perto do botão",
+      "group": "Compra",
+      "max": 4,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Energia",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Hidratação",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Intensidade",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "dumbbell",
+              "label": "Treino",
+              "image": "/icons/dumbbell.svg"
+            },
+            {
+              "value": "smile",
+              "label": "Satisfação",
+              "image": "/icons/smile.svg"
+            },
+            {
+              "value": "moon",
+              "label": "Noite",
+              "image": "/icons/moon.svg"
+            },
+            {
+              "value": "battery",
+              "label": "Bateria",
+              "image": "/icons/battery.svg"
+            },
+            {
+              "value": "target",
+              "label": "Foco",
+              "image": "/icons/target.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "lock",
+          "text": "Compra segura"
+        },
+        {
+          "icon": "truck",
+          "text": "Envio com rastreio"
+        },
+        {
+          "icon": "return",
+          "text": "7 dias para devolver"
+        }
+      ]
+    },
+    {
+      "id": "show_payments",
+      "type": "boolean",
+      "label": "Formas de pagamento perto do botão",
+      "group": "Compra",
+      "default": true
+    },
+    {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Escolha de quantidade em cartões",
+      "group": "Quantidade",
+      "default": true,
+      "help": "As faixas de desconto por quantidade do produto. Sem faixas, fica o campo de quantidade comum."
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título",
+      "group": "Quantidade",
+      "default": "Escolha a quantidade",
+      "visible_if": {
+        "show_tiers": true
+      }
+    },
+    {
+      "id": "one_label",
+      "type": "text",
+      "label": "Cartão de 1 unidade",
+      "group": "Quantidade",
+      "default": "1 unidade",
+      "visible_if": {
+        "show_tiers": true
+      }
+    },
+    {
+      "id": "first_badge",
+      "type": "text",
+      "label": "Selo da primeira faixa",
+      "group": "Quantidade",
+      "default": "Recomendado",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "help": "Use só o que for verdade, como \"Mais vendido\" quando ela for a mais vendida."
+    },
+    {
+      "id": "last_badge",
+      "type": "text",
+      "label": "Selo da última faixa",
+      "group": "Quantidade",
+      "default": "Melhor preço",
+      "visible_if": {
+        "show_tiers": true
+      }
+    },
+    {
+      "id": "show_cashback",
+      "type": "boolean",
+      "label": "Cashback",
+      "group": "Destaques",
+      "default": true,
+      "help": "As faixas de cashback vêm das configurações da loja. O valor sai do preço da variação escolhida."
+    },
+    {
+      "id": "cashback_format",
+      "type": "select",
+      "label": "Formato do cashback",
+      "group": "Destaques",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automático"
+        },
+        {
+          "value": "percent",
+          "label": "Percentual"
+        },
+        {
+          "value": "value",
+          "label": "Reais"
+        }
+      ],
+      "default": "auto",
+      "display": "buttons",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "help": "Automático mostra o valor em reais quando ele chega ao limite abaixo, e o percentual quando não chega."
+    },
+    {
+      "id": "cashback_threshold",
+      "type": "number",
+      "label": "Limite do automático (R$)",
+      "group": "Destaques",
+      "min": 0,
+      "max": 500,
+      "step": 0.5,
+      "default": 5,
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_format": "auto"
+      }
+    },
+    {
+      "id": "cashback_text",
+      "type": "text",
+      "label": "Texto do cashback",
+      "group": "Destaques",
+      "default": "Ganhe {cashback} de cashback",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "help": "{cashback} vira o cashback no formato escolhido; {percentual}, o percentual; {valor}, o valor em reais."
+    },
+    {
+      "id": "cashback_from",
+      "type": "boolean",
+      "label": "Avisar a partir de que valor vale o cashback",
+      "group": "Destaques",
+      "default": false,
+      "visible_if": {
+        "show_cashback": true
+      }
+    },
+    {
+      "id": "cashback_from_text",
+      "type": "text",
+      "label": "Texto do aviso",
+      "group": "Destaques",
+      "default": "Ganhe {percentual} de cashback em compras a partir de {minimo}",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_from": true
+      },
+      "help": "{percentual} vira o percentual; {minimo}, o valor mínimo da compra."
+    },
+    {
+      "id": "show_spend",
+      "type": "boolean",
+      "label": "Desconto pelo valor da compra",
+      "group": "Destaques",
+      "default": true
+    },
+    {
+      "id": "spend_title",
+      "type": "text",
+      "label": "Título do desconto pelo valor",
+      "group": "Destaques",
+      "default": "Quanto mais você leva, mais economiza",
+      "visible_if": {
+        "show_spend": true
+      }
+    },
+    {
+      "id": "spend_note",
+      "type": "text",
+      "label": "Nota do desconto pelo valor",
+      "group": "Destaques",
+      "default": "Em produtos participantes",
+      "visible_if": {
+        "show_spend": true
+      },
+      "help": "Vazia, a nota some: deixe vazia quando o desconto vale para a loja toda."
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits",
+      "group": "Destaques",
+      "default": true,
+      "help": "Os kits do catálogo que levam este produto."
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Destaques",
+      "default": "Leve o kit",
+      "visible_if": {
+        "show_kits": true
+      }
+    },
+    {
+      "id": "show_video",
+      "type": "boolean",
+      "label": "Vídeo do produto",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "description_open",
+      "type": "boolean",
+      "label": "Descrição aberta",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_specifications",
+      "type": "boolean",
+      "label": "Detalhes",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "show_shipping",
+      "type": "boolean",
+      "label": "Entrega e trocas",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "shipping_title",
+      "type": "text",
+      "label": "Título de entrega e trocas",
+      "group": "Conteúdo",
+      "default": "Entrega e trocas"
+    },
+    {
+      "id": "shipping_text",
+      "type": "richtext",
+      "label": "Texto de entrega e trocas",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O frete e o prazo são calculados no checkout, a partir do seu CEP. Você tem 7 dias depois de receber para devolver."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

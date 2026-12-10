@@ -1,0 +1,121 @@
+{
+  "name": "Categorias",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Compre por categoria"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Categorias",
+      "group": "Conteúdo",
+      "max": 12,
+      "help": "Vazia, aparecem as categorias principais da loja. O estilo fica nas configurações do tema.",
+      "fields": [
+        {
+          "id": "category",
+          "type": "category",
+          "label": "Categoria"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem",
+          "help": "Vazia, vale a capa da categoria."
+        }
+      ]
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Por linha no computador",
+      "group": "Layout",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

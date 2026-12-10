@@ -1,0 +1,178 @@
+{
+  "name": "Texto",
+  "icon": "text-box",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Um recado para quem chega"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Use este espaço para contar a história da marca, anunciar uma novidade ou explicar um diferencial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho do título",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "large",
+          "label": "Grande"
+        },
+        {
+          "value": "huge",
+          "label": "Gigante"
+        }
+      ],
+      "default": "large",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Fundo próprio",
+      "group": "Estilo",
+      "help": "Vazio, vale o das cores da seção."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Texto próprio",
+      "group": "Estilo"
+    }
+  ]
+}

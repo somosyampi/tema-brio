@@ -1,0 +1,193 @@
+{
+  "name": "Mural de avaliações",
+  "icon": "stars",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Avaliações"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Quem usa, recomenda"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "reviews",
+      "type": "reviews",
+      "label": "Avaliações da loja",
+      "group": "Conteúdo",
+      "max": 24
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Depoimentos escritos",
+      "group": "Conteúdo",
+      "max": 12,
+      "help": "Para depoimentos que chegaram por outros canais. Use só depoimentos reais.",
+      "fields": [
+        {
+          "id": "quote",
+          "type": "textarea",
+          "label": "Depoimento"
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "detail",
+          "type": "text",
+          "label": "Detalhe",
+          "default": "",
+          "help": "Cidade ou produto comprado."
+        },
+        {
+          "id": "rating",
+          "type": "select",
+          "label": "Nota",
+          "options": [
+            {
+              "value": 5,
+              "label": "5 estrelas"
+            },
+            {
+              "value": 4,
+              "label": "4 estrelas"
+            },
+            {
+              "value": 3,
+              "label": "3 estrelas"
+            },
+            {
+              "value": 0,
+              "label": "Sem nota"
+            }
+          ],
+          "default": 5
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "masonry",
+          "label": "Mural"
+        },
+        {
+          "value": "rail",
+          "label": "Carrossel"
+        },
+        {
+          "value": "spotlight",
+          "label": "Destaque"
+        }
+      ],
+      "default": "masonry",
+      "display": "buttons"
+    },
+    {
+      "id": "columns",
+      "type": "number",
+      "label": "Colunas no computador",
+      "group": "Layout",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "id": "show_product",
+      "type": "boolean",
+      "label": "Link do produto avaliado",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "Números",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "manual": "Os números desta seção são escritos por você, e não contados pela loja. Use números verdadeiros: informação falsa pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Números",
+      "group": "Conteúdo",
+      "max": 6,
+      "fields": [
+        {
+          "id": "value",
+          "type": "text",
+          "label": "Número",
+          "default": "",
+          "placeholder": "+10 mil"
+        },
+        {
+          "id": "label",
+          "type": "text",
+          "label": "Legenda",
+          "default": "",
+          "placeholder": "pedidos entregues"
+        }
+      ]
+    },
+    {
+      "id": "show_rating",
+      "type": "boolean",
+      "label": "Nota do produto",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "Na página do produto e na landing page, a nota e o total de avaliações dele, quando houver."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Em linha"
+        },
+        {
+          "value": "tiles",
+          "label": "Blocos"
+        },
+        {
+          "value": "ticker",
+          "label": "Em movimento"
+        }
+      ],
+      "default": "row",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "contrast",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "sections": [
+    {
+      "id": "headline",
+      "type": "offer-headline",
+      "settings": {
+        "title": "Chegou a hora de garantir o seu",
+        "layout": "left",
+        "padding": "s"
+      }
+    },
+    {
+      "id": "offer",
+      "type": "kit-offer"
+    },
+    {
+      "id": "faixa",
+      "type": "marquee"
+    },
+    {
+      "id": "beneficios",
+      "type": "bento",
+      "settings": {
+        "eyebrow": "O que você ganha",
+        "title": "Tudo o que ele faz por você"
+      }
+    },
+    {
+      "id": "antes-depois",
+      "type": "before-after"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "como-funciona",
+      "type": "steps",
+      "settings": {
+        "eyebrow": "Em 3 passos",
+        "title": "Como usar"
+      }
+    },
+    {
+      "id": "numeros",
+      "type": "stats"
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews",
+      "settings": {
+        "title": "Quem comprou, aprovou"
+      }
+    },
+    {
+      "id": "garantia",
+      "type": "guarantee",
+      "settings": {
+        "layout": "banner"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq",
+      "settings": {
+        "items": [
+          {
+            "question": "Qual é o prazo de entrega?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "O prazo depende do seu CEP e aparece no checkout, antes de você pagar. Todo pedido sai com código de rastreio."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Posso devolver se não gostar?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Pode. Você tem 7 dias depois de receber para devolver, sem precisar explicar o motivo."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "É seguro comprar aqui?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Sim. O pagamento é processado em ambiente seguro, e os seus dados ficam protegidos do começo ao fim."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chamada",
+      "type": "cta",
+      "settings": {
+        "title": "Garanta o seu agora"
+      }
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

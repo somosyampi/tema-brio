@@ -1,0 +1,393 @@
+{
+  "name": "Grade de benefícios",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Por que escolher"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Feito para o seu dia a dia"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Blocos",
+      "group": "Conteúdo",
+      "max": 8,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "none",
+              "label": "Sem ícone",
+              "image": "/icons/none.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Energia",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Hidratação",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Intensidade",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "dumbbell",
+              "label": "Treino",
+              "image": "/icons/dumbbell.svg"
+            },
+            {
+              "value": "smile",
+              "label": "Satisfação",
+              "image": "/icons/smile.svg"
+            },
+            {
+              "value": "moon",
+              "label": "Noite",
+              "image": "/icons/moon.svg"
+            },
+            {
+              "value": "battery",
+              "label": "Bateria",
+              "image": "/icons/battery.svg"
+            },
+            {
+              "value": "target",
+              "label": "Foco",
+              "image": "/icons/target.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            }
+          ],
+          "display": "images",
+          "default": "sparkle"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem"
+        },
+        {
+          "id": "size",
+          "type": "select",
+          "label": "Tamanho",
+          "options": [
+            {
+              "value": "s",
+              "label": "Pequeno"
+            },
+            {
+              "value": "w",
+              "label": "Largo"
+            },
+            {
+              "value": "t",
+              "label": "Alto"
+            },
+            {
+              "value": "b",
+              "label": "Grande"
+            }
+          ],
+          "default": "s"
+        },
+        {
+          "id": "tone",
+          "type": "select",
+          "label": "Cor",
+          "options": [
+            {
+              "value": "auto",
+              "label": "Automática"
+            },
+            {
+              "value": "surface",
+              "label": "Superfície"
+            },
+            {
+              "value": "accent",
+              "label": "Destaque"
+            },
+            {
+              "value": "contrast",
+              "label": "Contraste"
+            },
+            {
+              "value": "sticker",
+              "label": "Adesivo"
+            }
+          ],
+          "default": "auto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "sparkle",
+          "title": "Resultado desde o primeiro uso",
+          "text": "Desenvolvido para entregar o que promete, sem complicação.",
+          "size": "b",
+          "tone": "accent"
+        },
+        {
+          "icon": "truck",
+          "title": "Entrega para todo o Brasil",
+          "text": "Seu pedido sai bem embalado e com código de rastreio.",
+          "size": "w",
+          "tone": "auto"
+        },
+        {
+          "icon": "lock",
+          "title": "Compra segura",
+          "text": "Pagamento protegido do começo ao fim.",
+          "size": "s",
+          "tone": "auto"
+        },
+        {
+          "icon": "return",
+          "title": "7 dias para devolver",
+          "text": "Não gostou? Devolva sem burocracia.",
+          "size": "s",
+          "tone": "contrast"
+        },
+        {
+          "icon": "chat",
+          "title": "Atendimento de gente",
+          "text": "Fale com a gente antes, durante e depois da compra.",
+          "size": "w",
+          "tone": "auto"
+        },
+        {
+          "icon": "star",
+          "title": "Qualidade que dura",
+          "text": "Materiais pensados para o uso de todo dia.",
+          "size": "w",
+          "tone": "surface"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "bento",
+          "label": "Mosaico"
+        },
+        {
+          "value": "cards",
+          "label": "Cartões iguais"
+        },
+        {
+          "value": "list",
+          "label": "Lista"
+        }
+      ],
+      "default": "bento",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

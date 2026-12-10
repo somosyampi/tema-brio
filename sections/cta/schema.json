@@ -1,0 +1,198 @@
+{
+  "name": "Chamada final",
+  "icon": "text-cta",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "manual": "Com a contagem regressiva ligada, o prazo é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Chegou a sua vez"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Peça hoje e receba em casa, com pagamento seguro e 7 dias para devolver."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Comprar agora",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio: na landing page e no produto, leva à compra; nas outras páginas, à primeira categoria."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "trust",
+      "type": "textarea",
+      "label": "Garantias embaixo do botão",
+      "group": "Conteúdo",
+      "default": "Pagamento seguro\nEntrega com rastreio\n7 dias para devolver",
+      "help": "Uma por linha."
+    },
+    {
+      "id": "countdown",
+      "type": "select",
+      "label": "Contagem regressiva",
+      "group": "Contagem",
+      "options": [
+        {
+          "value": "off",
+          "label": "Desligada"
+        },
+        {
+          "value": "daily",
+          "label": "Todo dia às 23:59"
+        },
+        {
+          "value": "date",
+          "label": "Numa data"
+        }
+      ],
+      "default": "off"
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Data e hora do fim",
+      "group": "Contagem",
+      "visible_if": {
+        "countdown": "date"
+      }
+    },
+    {
+      "id": "countdown_title",
+      "type": "text",
+      "label": "Título da contagem",
+      "group": "Contagem",
+      "default": "A oferta termina em",
+      "visible_if": {
+        "countdown": [
+          "daily",
+          "date"
+        ]
+      }
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Imagem de fundo",
+      "group": "Layout"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "poster",
+          "label": "Pôster"
+        },
+        {
+          "value": "split",
+          "label": "Lado a lado"
+        },
+        {
+          "value": "marquee",
+          "label": "Título em movimento"
+        }
+      ],
+      "default": "poster",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "accent",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "l",
+      "display": "buttons"
+    }
+  ]
+}

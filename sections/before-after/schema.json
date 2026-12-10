@@ -1,0 +1,170 @@
+{
+  "name": "Antes e depois",
+  "icon": "images",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Antes e depois"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Veja a diferença"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "before",
+      "type": "image",
+      "label": "Foto do antes",
+      "group": "Fotos"
+    },
+    {
+      "id": "after",
+      "type": "image",
+      "label": "Foto do depois",
+      "group": "Fotos"
+    },
+    {
+      "id": "before_label",
+      "type": "text",
+      "label": "Rótulo do antes",
+      "group": "Fotos",
+      "default": "Antes"
+    },
+    {
+      "id": "after_label",
+      "type": "text",
+      "label": "Rótulo do depois",
+      "group": "Fotos",
+      "default": "Depois"
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Resultados",
+      "group": "Conteúdo",
+      "default": "",
+      "help": "Um por linha, com um check na frente."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "slider",
+          "label": "Arrastar para comparar"
+        },
+        {
+          "value": "side",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "slider",
+      "display": "buttons"
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato das fotos",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        },
+        {
+          "value": "square",
+          "label": "Quadrada"
+        },
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        }
+      ],
+      "default": "landscape",
+      "display": "buttons"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Texto à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

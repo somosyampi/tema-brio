@@ -1,0 +1,253 @@
+{
+  "name": "Nós x eles",
+  "icon": "list-numbers",
+  "pages": [
+    "home",
+    "product",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Comparativo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Por que escolher a gente"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": ""
+    },
+    {
+      "id": "us_label",
+      "type": "text",
+      "label": "Nossa coluna",
+      "group": "Colunas",
+      "default": "",
+      "help": "Vazio, vale o nome da loja."
+    },
+    {
+      "id": "them_label",
+      "type": "text",
+      "label": "A outra coluna",
+      "group": "Colunas",
+      "default": "Outras opções"
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Imagem da nossa coluna",
+      "group": "Colunas",
+      "help": "Na página do produto e na landing page, vazia, vale a foto do produto."
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Conteúdo",
+      "max": 12,
+      "help": "Compare só o que for verdade e você puder mostrar.",
+      "fields": [
+        {
+          "id": "feature",
+          "type": "text",
+          "label": "O que se compara"
+        },
+        {
+          "id": "us",
+          "type": "select",
+          "label": "Nós",
+          "options": [
+            {
+              "value": "yes",
+              "label": "Sim"
+            },
+            {
+              "value": "no",
+              "label": "Não"
+            },
+            {
+              "value": "partial",
+              "label": "Em parte"
+            },
+            {
+              "value": "text",
+              "label": "Texto"
+            }
+          ],
+          "default": "yes"
+        },
+        {
+          "id": "us_text",
+          "type": "text",
+          "label": "Nosso texto",
+          "default": "",
+          "help": "Com \"Texto\" em Nós."
+        },
+        {
+          "id": "them",
+          "type": "select",
+          "label": "Eles",
+          "options": [
+            {
+              "value": "yes",
+              "label": "Sim"
+            },
+            {
+              "value": "no",
+              "label": "Não"
+            },
+            {
+              "value": "partial",
+              "label": "Em parte"
+            },
+            {
+              "value": "text",
+              "label": "Texto"
+            }
+          ],
+          "default": "no"
+        },
+        {
+          "id": "them_text",
+          "type": "text",
+          "label": "Texto deles",
+          "default": "",
+          "help": "Com \"Texto\" em Eles."
+        }
+      ],
+      "default": [
+        {
+          "feature": "Garantia de satisfação",
+          "us": "yes",
+          "them": "no"
+        },
+        {
+          "feature": "Entrega com rastreio",
+          "us": "yes",
+          "them": "partial"
+        },
+        {
+          "feature": "Atendimento por gente de verdade",
+          "us": "yes",
+          "them": "no"
+        },
+        {
+          "feature": "Desconto no Pix",
+          "us": "yes",
+          "them": "no"
+        },
+        {
+          "feature": "Devolução",
+          "us": "text",
+          "us_text": "7 dias, sem burocracia",
+          "them": "text",
+          "them_text": "Depende da loja"
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": ""
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "help": "Vazio, leva à compra na landing page e no produto."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "table",
+          "label": "Tabela"
+        },
+        {
+          "value": "cards",
+          "label": "Cartões"
+        },
+        {
+          "value": "versus",
+          "label": "Frente a frente"
+        }
+      ],
+      "default": "table",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Destaque"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        },
+        {
+          "value": "sticker",
+          "label": "Adesivo"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

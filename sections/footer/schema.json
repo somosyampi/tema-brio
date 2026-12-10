@@ -1,0 +1,160 @@
+{
+  "name": "Rodapé",
+  "icon": "footer",
+  "pages": [],
+  "groups": [
+    "footer"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "cta_title",
+      "type": "text",
+      "label": "Título da chamada",
+      "group": "Chamada",
+      "default": "Pronto para começar?",
+      "help": "No rodapé em pôster, escolhido nas configurações do tema."
+    },
+    {
+      "id": "cta_text",
+      "type": "textarea",
+      "label": "Texto da chamada",
+      "group": "Chamada",
+      "default": "Pagamento seguro, entrega para todo o Brasil e 7 dias para devolver."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Botão da chamada",
+      "group": "Chamada",
+      "default": "Comprar agora"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Chamada",
+      "help": "Vazio, leva à primeira categoria."
+    },
+    {
+      "id": "wordmark",
+      "type": "boolean",
+      "label": "Nome da loja gigante",
+      "group": "Marca",
+      "default": true,
+      "help": "No rodapé em pôster."
+    },
+    {
+      "id": "logo",
+      "type": "boolean",
+      "label": "Logo",
+      "group": "Marca",
+      "default": true
+    },
+    {
+      "id": "description",
+      "type": "boolean",
+      "label": "Descrição da loja",
+      "group": "Marca",
+      "default": true
+    },
+    {
+      "id": "categories",
+      "type": "boolean",
+      "label": "Categorias",
+      "group": "Colunas",
+      "default": true
+    },
+    {
+      "id": "categories_title",
+      "type": "text",
+      "label": "Título das categorias",
+      "group": "Colunas",
+      "default": "Loja"
+    },
+    {
+      "id": "pages_title",
+      "type": "text",
+      "label": "Título do atendimento",
+      "group": "Colunas",
+      "default": "Ajuda"
+    },
+    {
+      "id": "contact_title",
+      "type": "text",
+      "label": "Título do contato",
+      "group": "Colunas",
+      "default": "Fale com a gente"
+    },
+    {
+      "id": "whatsapp",
+      "type": "boolean",
+      "label": "WhatsApp",
+      "group": "Contato",
+      "default": true
+    },
+    {
+      "id": "phone",
+      "type": "boolean",
+      "label": "Telefone",
+      "group": "Contato",
+      "default": false
+    },
+    {
+      "id": "email",
+      "type": "boolean",
+      "label": "E-mail",
+      "group": "Contato",
+      "default": true
+    },
+    {
+      "id": "instagram",
+      "type": "boolean",
+      "label": "Instagram",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "facebook",
+      "type": "boolean",
+      "label": "Facebook",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "tiktok",
+      "type": "boolean",
+      "label": "TikTok",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "youtube",
+      "type": "boolean",
+      "label": "YouTube",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "pinterest",
+      "type": "boolean",
+      "label": "Pinterest",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "twitter",
+      "type": "boolean",
+      "label": "X",
+      "group": "Redes sociais",
+      "default": true
+    },
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Formas de pagamento",
+      "group": "Rodapé",
+      "default": true
+    }
+  ]
+}

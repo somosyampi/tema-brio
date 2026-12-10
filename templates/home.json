@@ -1,0 +1,48 @@
+{
+  "sections": [
+    {
+      "id": "heroi",
+      "type": "hero-product"
+    },
+    {
+      "id": "faixa",
+      "type": "marquee"
+    },
+    {
+      "id": "beneficios",
+      "type": "bento"
+    },
+    {
+      "id": "vitrine",
+      "type": "shelf"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare"
+    },
+    {
+      "id": "antes-depois",
+      "type": "before-after"
+    },
+    {
+      "id": "avaliacoes",
+      "type": "reviews-wall"
+    },
+    {
+      "id": "como-funciona",
+      "type": "steps"
+    },
+    {
+      "id": "garantia",
+      "type": "guarantee"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    },
+    {
+      "id": "chamada",
+      "type": "cta"
+    }
+  ]
+}

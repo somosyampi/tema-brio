@@ -1,8 +1,8 @@
-import { brl } from '@yampi/store-components/lib/format'
-import type { CardProduct, Prices } from '@yampi/store-components/lib/types'
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
-import { Price } from '@yampi/store-components/price'
-import { Rating } from '@yampi/store-components/rating'
+import { brl } from '@useyampi/store-components/lib/format'
+import type { CardProduct, Prices } from '@useyampi/store-components/lib/types'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
+import { Price } from '@useyampi/store-components/price'
+import { Rating } from '@useyampi/store-components/rating'
 import { BUY_ANCHOR, Hint, Icon, pageProduct, pixPrice, route, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 

@@ -1,7 +1,7 @@
-import { brl } from '@yampi/store-components/lib/format'
-import { Price } from '@yampi/store-components/price'
-import { Rating } from '@yampi/store-components/rating'
-import type { ProductPage, Store } from '@yampi/storefront-core/model'
+import { brl } from '@useyampi/store-components/lib/format'
+import { Price } from '@useyampi/store-components/price'
+import { Rating } from '@useyampi/store-components/rating'
+import type { ProductPage, Store } from '@useyampi/storefront-core/model'
 import { BUY_ANCHOR, Icon, pixPrice } from './shared'
 import Image from './shims/image'
 

@@ -1,4 +1,4 @@
-import { plural } from '@yampi/store-components/lib/labels'
+import { plural } from '@useyampi/store-components/lib/labels'
 import { Block, Hint, Intro, Marquee, pageProduct, type Props, type Settings } from '../../src/shared'
 
 const EXAMPLES = [

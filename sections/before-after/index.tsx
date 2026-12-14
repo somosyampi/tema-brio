@@ -1,4 +1,4 @@
-import type { ImageValue } from '@yampi/storefront-core/model'
+import type { ImageValue } from '@useyampi/storefront-core/model'
 import { Texture } from '../../src/art'
 import { BeforeAfter } from '../../src/before-after'
 import { Block, Checks, Intro, lines, type Props } from '../../src/shared'

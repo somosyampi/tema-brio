@@ -1,4 +1,4 @@
-import type { ImageValue } from '@yampi/storefront-core/model'
+import type { ImageValue } from '@useyampi/storefront-core/model'
 import { BUY_ANCHOR, Hint, Icon, Rich, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 

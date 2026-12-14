@@ -1,5 +1,5 @@
-import type { CardProduct } from '@yampi/store-components/lib/types'
-import type { CollectionValue } from '@yampi/storefront-core/model'
+import type { CardProduct } from '@useyampi/store-components/lib/types'
+import type { CollectionValue } from '@useyampi/storefront-core/model'
 import { ExampleProducts, Products } from '../../src/card'
 import { Block, Hint, Intro, More, route, type Props } from '../../src/shared'
 

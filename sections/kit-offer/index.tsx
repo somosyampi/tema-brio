@@ -1,4 +1,4 @@
-import { LandingOffer } from '@yampi/store-components/landing-offer'
+import { LandingOffer } from '@useyampi/store-components/landing-offer'
 import { QtyOne } from '../../src/qty'
 import { Checks, lines, type Props } from '../../src/shared'
 import { Assurance, badges, bulletsOf, discount, PHOTO_SIZES, THUMB, unitNote } from '../product-main'

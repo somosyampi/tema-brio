@@ -1,5 +1,5 @@
-import type { ImageValue } from '@yampi/storefront-core/model'
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
+import type { ImageValue } from '@useyampi/storefront-core/model'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
 import { Actions, BUY_ANCHOR, Icon, Marquee, lines, pageProduct, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 
